@@ -1,0 +1,285 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem 3rem;
+  gap: 0.75rem;
+}
+
+.home-button {
+  width: min(720px, 100%);
+  align-self: center;
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  color: #334155;
+  padding: 0.55rem 1rem;
+  border-radius: 10px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+}
+
+.home-button:hover {
+  background: #f8fafc;
+  border-color: #94a3b8;
+}
+
+.card {
+  width: min(720px, 100%);
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 1.75rem;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+h1,
+h2 {
+  margin: 0 0 0.75rem;
+  color: #0f172a;
+  line-height: 1.35;
+}
+
+.subtitle {
+  margin: 0 0 1.5rem;
+  color: #475569;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.field input,
+.field select {
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font: inherit;
+}
+
+.field small {
+  color: #64748b;
+  font-weight: 400;
+}
+
+.quick-counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.chip,
+.primary,
+.secondary,
+.option {
+  font: inherit;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.chip {
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  padding: 0.4rem 0.75rem;
+}
+
+.chip:hover {
+  background: #e2e8f0;
+}
+
+.primary {
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+}
+
+.primary:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.secondary {
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  color: #334155;
+  padding: 0.65rem 1rem;
+}
+
+.secondary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.quiz-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  color: #475569;
+}
+
+.level-badge {
+  background: #eff6ff;
+  color: #1d4ed8;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.progress {
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 1.25rem;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #3b82f6, #06b6d4);
+}
+
+.question-text {
+  font-size: 1.15rem;
+}
+
+.options {
+  list-style: none;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.option {
+  width: 100%;
+  text-align: left;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  padding: 0.85rem 1rem;
+}
+
+.option:hover {
+  border-color: #93c5fd;
+  background: #eff6ff;
+}
+
+.option.selected {
+  border-color: #2563eb;
+  background: #dbeafe;
+}
+
+.option:disabled {
+  cursor: default;
+}
+
+.option-correct {
+  border-color: #22c55e;
+  background: #dcfce7;
+}
+
+.option-wrong {
+  border-color: #ef4444;
+  background: #fee2e2;
+}
+
+.option-muted {
+  opacity: 0.65;
+}
+
+.answer-feedback {
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.answer-feedback p {
+  margin: 0;
+}
+
+.answer-feedback p + p {
+  margin-top: 0.5rem;
+}
+
+.feedback-correct {
+  background: #f0fdf4;
+  border: 1px solid #86efac;
+  color: #166534;
+}
+
+.feedback-wrong {
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  color: #991b1b;
+}
+
+.quiz-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.score {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 1.25rem;
+}
+
+.review-list {
+  list-style: none;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  display: grid;
+  gap: 0.85rem;
+  max-height: 55vh;
+  overflow: auto;
+}
+
+.review-list li {
+  border-radius: 10px;
+  padding: 0.85rem;
+  border: 1px solid #e2e8f0;
+}
+
+.review-list li.correct {
+  background: #f0fdf4;
+  border-color: #86efac;
+}
+
+.review-list li.wrong {
+  background: #fef2f2;
+  border-color: #fca5a5;
+}
+
+.review-title {
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.review-answer,
+.review-correct {
+  font-size: 0.95rem;
+  color: #475569;
+}
+
+.review-correct {
+  color: #166534;
+  margin-top: 0.25rem;
+}
